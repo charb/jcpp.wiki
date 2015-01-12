@@ -1,0 +1,1 @@
+Global description of the code architecture
