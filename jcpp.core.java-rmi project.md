@@ -1,8 +1,8 @@
-jcpp-rmi project is an implementation of an RPC server. 
+jcpp.core.java-rmi project is a Java implementation of an RPC server. 
 
-The first implementation is in Java and it was after re-written in C++ using JCPP.
+The first implementation is in Java and it was after re-written in C++ using JCPP in the jcpp.core.rmi project.
 
-It has more features than the RMI implementation provided with Java runtime.
+It has more features than the RMI implementation provided by Java.
 
 This page will try to explain its usage and some advanced features.
 
