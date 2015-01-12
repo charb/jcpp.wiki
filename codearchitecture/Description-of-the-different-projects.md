@@ -90,20 +90,38 @@ The project uses jcpp.cli in order to parse the command line arguments.
 
 # jcpp.junit
 
-
+As once can guess, the implementation of java junit framework. As annotations are not implemented yet, the framework works by extending objects. All C++ unit tests written are using it !
 
 # jcpp.cli
 
-
+Implementation of java cli. It used in jcpp.core.jcpp-exe to pass arguments passed from the native command line.
 
 # jcpp.xml
 
+Contains projects related to XML functionnalities.
+
+##### _jcpp.xml.jaxp_
+
+Project that defines basic SAX and DOM APIs and a very very simple implementation that should be enhanced for sure!
+
+##### _jcpp.xml.jaxp-tests_
+
+Very basic tests of the previous project.
 
 
 # jcpp.build
 
+##### _jcpp.build.pre.mavenplugin_
 
+Plugins used while compiling all the project. It should be more details, basically parses the include/sources to remove macros, generate reflection code, handle garbage collection ...
 
 # jcpp.tools
 
+##### _jcpp.tools.parser_
 
+Parses C++ code using CDT and gives an easy API. This project is used by the maven plugins.
+
+##### _jcpp.tools.converter_
+
+The dream :) 
+Transform any Java code giving its source code and its class files to C++ code using JCPP APIs. For the moment very basic but hopes to cover 80% of the generation shortly.
