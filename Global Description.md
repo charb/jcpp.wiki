@@ -23,7 +23,7 @@ The unix implementation of the native API. Mainly all the API are extended and t
 
 ##### d. _jcpp.native.api_
 
-This project is used as an entry point for the native layer.
+This project is used as an entry point to the native layer.
 
 
 
