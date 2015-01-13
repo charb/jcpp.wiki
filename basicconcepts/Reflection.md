@@ -12,60 +12,66 @@ Like in Java, JCPP defines the following features for doing reflection :
    * from any object instance, we can access to a its JClass by calling its getClass() method
    * from any class type, we can access to its JClass by calling its static method ::getClazz()
 
+# **JObject reflection**
 
-TODO
+As previously described, JObject is the parent of all objects like in Java (except for interfaces, packages and annotation). Here are the 2 available methods that allows reflection:
 
-
-
-# Main objects
-
-**_1. JObject_**
-
-JObject is the parent of all objets like in Java except for interfaces, and packages.
-From an object we can get its class, a string representation.
-We can also get an equivalent to 'MyType.class' in java with the static method getClazz
-
+``` 
 JObject{
 
     JClass getClass()
 
     static JClass getClazz()
+} 
+```
 
-}
 
+# **JInterface reflection**
 
-**_2. JInterface_**
+All JCPP interfaces should inherit JInterface and shouldn't inherit JObject obviously. And as in the case of JObject, it has the same 2 methods that allows reflection.
 
-To avoid the famous diamond problem of C++, I introduced JInterface just to mark the interfaces like JSerializable.
-
+```
 JInterface{
 
    static JClass getClazz()
-
 }
+```
 
-**_3. JPackage_**
+# **JPackage reflection**
 
-I wanted something rich at the level of the introspection so I also added a JPackage object type that will list its parent JPackage, its children and all the classes of the same package.
+JPackage lists all contained classes of the current package with its parent and children packages.
 
-
-I took as a convention that Java package is a C++ namespace.
-This is usefull to easy classloading ...
-
+```
 JPackage{
 
     JPackage getSuperPackage()
 
-    JPackage[] getPackages()
+    JList* getPackages()
 
-    JClass[]  getClasses()
-
+    JList*  getClasses()
 }
+```
 
-Some JPackage examples are JCPP::gePackage, JCPP::IO::getPackage, JCPP::LANG::REFLECT::getPackage, ...
 
-_**4. JClassLoader**_
+# **jcpp::net::JURLClassLoader**
 
-Same as in Java, we have a JClassLoader that will contain the available JClass.
+Obviously, JCPP does not intervene at the low level of the compilation step and the linking step.
+Built libraries will be compiled and linked normally, having even dependencies on JCPP ones.
 
+JCPP classloader is simply a map of class_name => JClass. The aim is to implement the method loadClass(JString) in the jcpp::lang::JClassLoader. For the moment, only one classloader is implemented and it is JURLClassLoader.
+
+JURLClassLoader takes as input a set of libraries path and loads them in memory. 
+After that, it gets an interface object JPackageLoader, which should return all JPackage roots that this library provides. Once we have the roots, traversing all packages and adding all encountered classes in the JClassLoader map is straightforward.
+
+JURLClassLoader is used to implement the only executable that JCPP has, jcpp-exe. This executable is like 'java' executable. It takes as input:
+
+   * a classpath composed of a list of files that corresponds to the libraries that provide a JPackageLoader
+
+   * a classname which will be the class to load from the created JURLClassLoader. 
+     Once the class loaded, the C++ main will look for a JCPP main which should be static and have String[] as a parameter
+
+   * a set of arguments that will be passed to the JCPP main
+
+Clearly, here is a benefit from having reflection features. One C++ main is enough to be able to run any JCPP main: load its class using classloader, find the static main method, and invoke it passing the command line arguments!
+ 
 
