@@ -6,7 +6,7 @@
 **Setup**
 
 * [[How to Compile]]
-* [[Why use nar]]
+* [[Why use Maven, Nar, CDT]]
 
 **Concepts**
 
