@@ -1,3 +1,9 @@
-**Installation**
+**Setup**
 
-* [[jcpp.core.javarmi project]]
+* [[How to Compile]]
+* [[Why use nar]]
+
+**Code Architecture**
+
+* [[Global Description]]
+* [[jcpp.core.javarmi]]
