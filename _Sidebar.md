@@ -11,7 +11,7 @@
 **Concepts**
 
 * [[JCPP Objects]]
-* [[Reflection]]
+* [[Introduction to Reflection]]
 * [[Marshalling]]
 
 **Code Architecture**
