@@ -2,7 +2,7 @@ Having the same basic objects and reflection features than in Java allows us to 
 
 jcpp::io offers the same functionnalities/objects than java.io.
 
-The most important objects are:
+The most important objects for serialization are:
 
 ```
 JObjectOutputStream{
@@ -15,3 +15,5 @@ JObjectInputStream{
 JObject readObject()
 }
 ```
+
+Most of java.io objects are implemented ...
