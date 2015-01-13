@@ -12,9 +12,11 @@ There is no manipulation of the memory, no template usage, no memory handling (o
 
 It might be shocking if we are used to C++, but when we come from Java world it is straightforward.
 
-**You need open-source than are easy to find in Java and not in C++**
+**You need an open-source project that are easy to find in Java and not in C++**
 
 There are very few C++ open-source projects and the few powerful ones are very difficult to code review or to patch. Their readability is quite challenging. Of course you can find Java open-source projects that have the same issue, but the most used ones are very easy to read and debug.
+
+**You need the same cross platform features that you have in Java but harder to find in C++**
 
 
 
