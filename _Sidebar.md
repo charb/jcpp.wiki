@@ -23,5 +23,5 @@
 
 **RMI**
 
-* [[How RMI works]]
-* [[RMI configurations]]
+* [[How it works]]
+* [[Advanced configuration]]
