@@ -1,3 +1,3 @@
 **Installation**
 
-* [[System Notifications]]
+* [[jcpp.core.javarmi project]]
