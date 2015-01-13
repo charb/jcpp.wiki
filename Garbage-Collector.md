@@ -1,0 +1,3 @@
+* Explain global algorithm
+* Explain how CDT/Maven plugin helpes
+* Explain more advanced things like: what is the generated code, ...
