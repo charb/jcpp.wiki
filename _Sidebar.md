@@ -20,3 +20,8 @@
 
 * [[Global Description]]
 * [[jcpp.core.javarmi]]
+
+**RMI**
+
+* [[How RMI works]]
+* [[RMI configurations]]
