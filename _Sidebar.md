@@ -1,4 +1,7 @@
-[[Home]]
+**Quick Start**
+
+* [[What it does]]
+* [[What it doesn't do]]
 
 **Setup**
 
