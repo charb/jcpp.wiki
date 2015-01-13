@@ -19,7 +19,7 @@
 **Code Architecture**
 
 * [[Global Description]]
-* [[jcpp.core.javarmi]]
+* [[jcpp::core::javarmi]]
 
 **jcpp::native**
 
