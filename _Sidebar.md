@@ -14,6 +14,7 @@
 * [[Introduction to Reflection]]
 * [[Reflection behind the scenes]]
 * [[Marshaling]]
+* [[Garbage Collector]]
 
 **Code Architecture**
 
