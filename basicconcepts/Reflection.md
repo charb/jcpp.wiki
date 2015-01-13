@@ -1,10 +1,20 @@
-The aim is to provide reflection functionalities as rich as in Java.
+In order to have a very rich and easy RMI module, once should have a very rich and easy way to do reflection.
+Both are highly related and well solved in Java and within the JDK.
 
-There are plenty of solutions in C++, which I am not plenty aware of :)
+JCPP uses the same principles and provides the same features of reflection than Java.
 
-I wanted to have something identical to Java with a Class definition that contains Method, Field, ..., with the same kind of introspection that we can get.
+# **Introduction**
 
-That's why we have the following objects and packages.
+Like in Java, JCPP defines the following features for doing reflection :
+
+   * jcpp:lang::JClass provides reflection features
+   * jcpp::lang::reflect contain JMethod, JConstructor, JField, ...
+   * from any object instance, we can access to a its JClass by calling its getClass() method
+   * from any class type, we can access to its JClass by calling its static method ::getClazz()
+
+
+TODO
+
 
 
 # Main objects
