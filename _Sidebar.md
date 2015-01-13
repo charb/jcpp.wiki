@@ -1,3 +1,5 @@
+[[Home]]
+
 **Setup**
 
 * [[How to Compile]]
