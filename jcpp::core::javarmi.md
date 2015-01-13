@@ -1,6 +1,6 @@
-jcpp.core.java-rmi project is a Java implementation of an RPC server. 
+jcpp::core::java-rmi project is a Java implementation of an RPC server. 
 
-The first implementation is in Java and it was after re-written in C++ using JCPP in the jcpp.core.rmi project.
+The first implementation is in Java and it was after re-written in C++ using JCPP in the jcpp::core::rmi project.
 
 It has more features than the RMI implementation provided by Java.
 
@@ -8,8 +8,7 @@ This page will try to explain its usage and some advanced features.
 
 ###   How to start the server 
 
-``    
-
+```
      EndPoint endPoint=new EndPoint("localhost",9876,"site1"); 
       
      Server server=Server.create(endPoint,new TransportRouter(),new ConnectionConfiguration()); 
@@ -18,7 +17,7 @@ This page will try to explain its usage and some advanced features.
       
      server.getRegistry().bind(IRemoteSample.class.getName(),rs,new Class[]{IRemoteSample.class});
         
-``
+```
 
 * An endpoint corresponds to the address of a running server.
 
@@ -45,17 +44,15 @@ The socket layer uses the provided information to reach the targeted host and po
 
 * Then use the local server instance to lookup the remote IServer
 
-`
-
+```
     IServer remoteServer=localServer.lookup(remoteEndPoint,IServer.class);
- 
-`
+```
 
 * From the remoteServer, we can access the IRegistry that will allow us to lookup a remote object given its Id
 
 ###  Usage of a Gateway server
 
-A gateway server can be run using the following main jcpp.rmi.server.impl.gateway.Gateway
+A gateway server can be run using the following main jcpp.rmi.server.gateway.Gateway
 
 Behind the scenes, at the socket layer opening a socket can be translated into opening n sockets through the gateway servers. This decision is based on the configuration of the ITransportRouter
 
