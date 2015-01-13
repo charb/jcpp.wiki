@@ -10,7 +10,7 @@
 
 **Concepts**
 
-* [[JCPP Object]]
+* [[JCPP Objects]]
 * [[Marshalling]]
 * [[Reflection]]
 
