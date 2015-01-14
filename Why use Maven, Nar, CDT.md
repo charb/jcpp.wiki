@@ -16,7 +16,7 @@ All C++ parsers written in C++ are very hard to use, code review.
 
 # **Maven project lifecycle**
 
-Nar is used to compile C++ code using native OS compilers and linkers, so JCPP doesn't compile the code !
+Nar is used to compile C++ code using native OS compilers and linkers, JCPP doesn't compile the code !
 
 
 JCPP uses Maven ability to change the lifecycle of the project by adding pre and post compilation steps to achieve the following
