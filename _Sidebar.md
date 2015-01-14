@@ -2,6 +2,7 @@
 
 * [[What it does]]
 * [[What it doesn't do]]
+* [[Code Architecture]]
 
 **Setup**
 
@@ -16,11 +17,6 @@
 * [[Marshaling]]
 * [[Garbage Collector]]
 
-**Code Architecture**
-
-* [[Global Description]]
-* [[jcpp::core::javarmi]]
-
 **jcpp::native**
 
 * [[native-api project]]
@@ -31,6 +27,7 @@
 
 **RMI**
 
+* [[jcpp::core::javarmi]]
 * [[How it works]]
 * [[Advanced configuration]]
 
