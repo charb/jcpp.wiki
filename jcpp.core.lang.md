@@ -1,0 +1,3 @@
+As described previously, this project is the main project that defines basic and main objects and packages like JObject, JPackage, jcpp::lang, jcpp::io, ...
+
+As all classes and methods have the same functionalities than the Java one, the javadoc of the Java API is enough to understand and use the JCPP API.
