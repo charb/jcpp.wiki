@@ -83,3 +83,6 @@ In order to ease reflection, jcpp::lang::reflect::JPackage object is introduced.
 
 This allows us to introduce the notion of a classloader. Of course the notion is not as powerful as in Java, but it offers features that are helpful for introspection. To be checked in another documentation.
 
+### *Annotations*
+
+Basic classes that represent an annotation exist. The feature is not completely implemented.
