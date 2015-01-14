@@ -17,19 +17,36 @@
 * [[Marshaling]]
 * [[Garbage Collector]]
 
-**jcpp::native**
+**NATIVE layer**
 
 * [[native-api project]]
 * [[native-include project]]
 * [[native-windows project]]
 * [[native-unix project]]
 
+**LANG**
+
+* [[jcpp.core.lang]]
+* [[jcpp.core.jcpp-exe]]
+
+**UTIL-CONCURRENT**
+
+* [[jcpp.core.util-concurrent]]
 
 **RMI**
 
-* [[jcpp::core::javarmi]]
+* [[jcpp.core.javarmi]]
 * [[How it works]]
 * [[Advanced configuration]]
+
+**Open-sources**
+
+* [[JUnit]]
+* [[CLI]]
+
+**XML**
+
+* [[jcpp.xml.jaxp]]
 
 **Tools**
 
