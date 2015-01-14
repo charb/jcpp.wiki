@@ -1,10 +1,10 @@
-Like in Java, all objects should extend jcpp.lang.JObject. 
+Like in Java, all objects should extend jcpp::lang::JObject. 
 
 There are few types of objects that don't : interfaces, packages and annotations.
 
 ### *Basic types*
 
-Every Java basic types has a JCPP object that corresponds to it:
+Every Java basic type has a JCPP object that corresponds to it:
 
    * int <=> jcpp::lang::JPrimitiveInt
 
@@ -67,7 +67,7 @@ For example jcpp::lang::JClass, jcpp::lang::JObject, jcpp::lang::reflect::JMetho
 
 ### *Interfaces*
 
-Interfaces have another object hierarchy than objects. All JCPP interfaces extends jcpp::lang::JInterface.
+Interfaces have another object hierarchy than classes. All JCPP interfaces extends jcpp::lang::JInterface.
 For example: jcpp::io::JSerializable, jcpp::util::JComparator, ...
 
 Even if C++ language allows multiple polymorphism, JCPP module like in Java forbids it. Of course, it cannot forbids it at compile time, but most of JCPP features won't work correctly.
