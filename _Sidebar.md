@@ -35,7 +35,7 @@
 
 **RMI**
 
-* [[jcpp.core.javarmi]]
+* [[jcpp.core.java-rmi]]
 * [[How it works]]
 * [[Advanced configuration]]
 
