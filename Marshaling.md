@@ -7,12 +7,12 @@ The most important objects for serialization are:
 ```
 JObjectOutputStream{
 
-void writeObject(JObject)
+    void writeObject(JObject)
 }
 
 JObjectInputStream{
 
-JObject readObject()
+    JObject readObject()
 }
 ```
 
