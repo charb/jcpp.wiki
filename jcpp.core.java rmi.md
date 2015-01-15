@@ -58,15 +58,13 @@ Behind the scenes, at the socket layer opening a socket can be translated into o
 
 ###  ITransportRouter
 
-''   
-     
+```
      public interface ITransportRouter {
      
           public Route findRoute(String localSite, EndPoint remoteEndPoint);
      
      }
-
-    ''
+```
 
 This object will decide which route to take based on the current site passed in parameter and the targeted site which is represented by the remoteEndPoint object.
 
@@ -79,7 +77,7 @@ There are several type of listeners that will allow the local server or the remo
          2. IInvocationExceptionHandler called when exception occurs
          3. INotExportedObjectListener called when marshalling an non exported object
          4. INotSerializableObjectHandler called when a non serializable object is encountered while serializing
-         5. IGCClientListener used when object are un/exported
+         5. IGCClientListener used when an object is un/exported
          6. ILifecycle used when client endpoints are closed
 
 
