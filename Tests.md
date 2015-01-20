@@ -274,7 +274,7 @@ D:\github\charb\jcpp\core\rmi-tests>copy ..\..\core\rmi-tests\target\nar\core-rm
 D:\github\charb\jcpp\core\rmi-tests>cd assembly
 
 D:\github\charb\jcpp\core\rmi-tests\assembly>jcpp-exe -classpath=jcpp-cli-1.0.dll;core-lang-1.0.dll;jcpp-junit-1.0.dll;core-util-concurrent-1.0.dll;core-tests-1.0.dll;core-util-concurrent-tests-1.0.dll;core-rmi-1.0.dll;core-rmi-tests-1.0.dll -classname=junit.textui.TestRunner jcpp.rmi.server.RMIServerTestSuite
-.Lookup returns ==Proxy[InvocationHandler:Proxy[ObjectPointer[EndPoint[Address[pcyazbeck.lb.murex.com:9875]:site1][Id:jcpp.rmi.server.connection.IRegistry]], Interfaces[jcpp.rmi.server.connection.IRegistry]]][Interfaces:jcpp.rmi.server.connection.IRegistry,]
+.Lookup returns ==Proxy[InvocationHandler:Proxy[ObjectPointer[EndPoint[Address[toto:9875]:site1][Id:jcpp.rmi.server.connection.IRegistry]], Interfaces[jcpp.rmi.server.connection.IRegistry]]][Interfaces:jcpp.rmi.server.connection.IRegistry,]
 List returns == [Ljava.lang.String;@75584608
 0=jcpp.rmi.server.connection.IServer
 0=class java.lang.String
