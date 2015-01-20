@@ -229,7 +229,375 @@ rs.getSampleObject()==[bool1:false][byte1:123][c1:c][d1:456.0][f1:789.0][l1:124]
 Here is the C++ tests run: 
 
 ```
-5=class java.lang.String
-Call [288]:
+
+D:\github\charb\jcpp\core\rmi-tests>run.bat
+
+D:\github\charb\jcpp\core\rmi-tests>mkdir assembly
+A subdirectory or file assembly already exists.
+
+D:\github\charb\jcpp\core\rmi-tests>copy ..\..\native\windows\target\nar\native-windows-1.0-amd64-Windows-msvc-shared\lib\amd64-Windows-msvc\shared\native-windows-1.0.dll assembly
+        1 file(s) copied.
+
+D:\github\charb\jcpp\core\rmi-tests>copy ..\..\native\include\target\nar\native-include-1.0-amd64-Windows-msvc-shared\lib\amd64-Windows-msvc\shared\native-include-1.0.dll assembly
+        1 file(s) copied.
+
+D:\github\charb\jcpp\core\rmi-tests>copy ..\..\native\api\target\nar\native-api-1.0-amd64-Windows-msvc-shared\lib\amd64-Windows-msvc\shared\native-api-1.0.dll assembly
+        1 file(s) copied.
+
+D:\github\charb\jcpp\core\rmi-tests>copy ..\..\core\lang\target\nar\core-lang-1.0-amd64-Windows-msvc-shared\lib\amd64-Windows-msvc\shared\core-lang-1.0.dll assembly
+        1 file(s) copied.
+
+D:\github\charb\jcpp\core\rmi-tests>copy ..\..\core\util-concurrent\target\nar\core-util-concurrent-1.0-amd64-Windows-msvc-shared\lib\amd64-Windows-msvc\shared\core-util-concurrent-1.0.dll assembly
+        1 file(s) copied.
+
+D:\github\charb\jcpp\core\rmi-tests>copy ..\..\core\jcpp-exe\target\nar\jcpp-exe-1.0-amd64-Windows-msvc-executable\bin\amd64-Windows-msvc\jcpp-exe.exe assembly
+        1 file(s) copied.
+
+D:\github\charb\jcpp\core\rmi-tests>copy ..\..\junit\target\nar\jcpp-junit-1.0-amd64-Windows-msvc-shared\lib\amd64-Windows-msvc\shared\jcpp-junit-1.0.dll assembly
+        1 file(s) copied.
+
+D:\github\charb\jcpp\core\rmi-tests>copy ..\..\cli\target\nar\jcpp-cli-1.0-amd64-Windows-msvc-shared\lib\amd64-Windows-msvc\shared\jcpp-cli-1.0.dll assembly
+        1 file(s) copied.
+
+D:\github\charb\jcpp\core\rmi-tests>copy ..\..\core\tests\target\nar\core-tests-1.0-amd64-Windows-msvc-shared\lib\amd64-Windows-msvc\shared\core-tests-1.0.dll assembly
+        1 file(s) copied.
+
+D:\github\charb\jcpp\core\rmi-tests>copy ..\..\core\util-concurrent-tests\target\nar\core-util-concurrent-tests-1.0-amd64-Windows-msvc-shared\lib\amd64-Windows-msvc\shared\core-util-concurrent-tests-1.0.dll assembly
+        1 file(s) copied.
+
+D:\github\charb\jcpp\core\rmi-tests>copy ..\..\core\rmi\target\nar\core-rmi-1.0-amd64-Windows-msvc-shared\lib\amd64-Windows-msvc\shared\core-rmi-1.0.dll assembly
+        1 file(s) copied.
+
+D:\github\charb\jcpp\core\rmi-tests>copy ..\..\core\rmi-tests\target\nar\core-rmi-tests-1.0-amd64-Windows-msvc-shared\lib\amd64-Windows-msvc\shared\core-rmi-tests-1.0.dll assembly
+        1 file(s) copied.
+
+D:\github\charb\jcpp\core\rmi-tests>cd assembly
+
+D:\github\charb\jcpp\core\rmi-tests\assembly>jcpp-exe -classpath=jcpp-cli-1.0.dll;core-lang-1.0.dll;jcpp-junit-1.0.dll;core-util-concurrent-1.0.dll;core-tests-1.0.dll;core-util-concurrent-tests-1.0.dll;core-rmi-1.0.dll;core-rmi-tests-1.0.dll -classname=junit.textui.TestRunner jcpp.rmi.server.RMIServerTestSuite
+.Lookup returns ==Proxy[InvocationHandler:Proxy[ObjectPointer[EndPoint[Address[pcyazbeck.lb.murex.com:9875]:site1][Id:jcpp.rmi.server.connection.IRegistry]], Interfaces[jcpp.rmi.server.connection.IRegistry]]][Interfaces:jcpp.rmi.server.connection.IRegistry,]
+List returns == [Ljava.lang.String;@75584608
+0=jcpp.rmi.server.connection.IServer
+0=class java.lang.String
+1=jcpp.rmi.server.IRemoteSample
+1=class java.lang.String
+2=jcpp.rmi.server.connection.IGCClient
+2=class java.lang.String
+3=jcpp.rmi.server.connection.IGC
+3=class java.lang.String
+4=jcpp.rmi.server.connection.IRegistry
+4=class java.lang.String
+Call [0]:
 [Ljava.lang.String;
-0=jcpp.rmi.server.connection.IGCClient
+0=jcpp.rmi.server.connection.IServer
+0=class java.lang.String
+1=jcpp.rmi.server.IRemoteSample
+1=class java.lang.String
+2=jcpp.rmi.server.connection.IGCClient
+2=class java.lang.String
+3=jcpp.rmi.server.connection.IGC
+3=class java.lang.String
+4=jcpp.rmi.server.connection.IRegistry
+4=class java.lang.String
+Call [1]:
+[Ljava.lang.String;
+0=jcpp.rmi.server.connection.IServer
+0=class java.lang.String
+1=jcpp.rmi.server.IRemoteSample
+1=class java.lang.String
+2=jcpp.rmi.server.connection.IGCClient
+2=class java.lang.String
+3=jcpp.rmi.server.connection.IGC
+3=class java.lang.String
+4=jcpp.rmi.server.connection.IRegistry
+4=class java.lang.String
+Call [2]:
+[Ljava.lang.String;
+0=jcpp.rmi.server.connection.IServer
+0=class java.lang.String
+1=jcpp.rmi.server.IRemoteSample
+1=class java.lang.String
+2=jcpp.rmi.server.connection.IGCClient
+2=class java.lang.String
+3=jcpp.rmi.server.connection.IGC
+3=class java.lang.String
+4=jcpp.rmi.server.connection.IRegistry
+4=class java.lang.String
+Call [3]:
+[Ljava.lang.String;
+0=jcpp.rmi.server.connection.IServer
+0=class java.lang.String
+1=jcpp.rmi.server.IRemoteSample
+1=class java.lang.String
+2=jcpp.rmi.server.connection.IGCClient
+2=class java.lang.String
+3=jcpp.rmi.server.connection.IGC
+3=class java.lang.String
+4=jcpp.rmi.server.connection.IRegistry
+4=class java.lang.String
+Call [4]:
+[Ljava.lang.String;
+0=jcpp.rmi.server.connection.IServer
+0=class java.lang.String
+1=jcpp.rmi.server.IRemoteSample
+1=class java.lang.String
+2=jcpp.rmi.server.connection.IGCClient
+2=class java.lang.String
+3=jcpp.rmi.server.connection.IGC
+3=class java.lang.String
+4=jcpp.rmi.server.connection.IRegistry
+4=class java.lang.String
+Call [5]:
+[Ljava.lang.String;
+0=jcpp.rmi.server.connection.IServer
+0=class java.lang.String
+1=jcpp.rmi.server.IRemoteSample
+1=class java.lang.String
+2=jcpp.rmi.server.connection.IGCClient
+2=class java.lang.String
+3=jcpp.rmi.server.connection.IGC
+3=class java.lang.String
+4=jcpp.rmi.server.connection.IRegistry
+4=class java.lang.String
+Call [6]:
+[Ljava.lang.String;
+0=jcpp.rmi.server.connection.IServer
+0=class java.lang.String
+1=jcpp.rmi.server.IRemoteSample
+1=class java.lang.String
+2=jcpp.rmi.server.connection.IGCClient
+2=class java.lang.String
+3=jcpp.rmi.server.connection.IGC
+3=class java.lang.String
+4=jcpp.rmi.server.connection.IRegistry
+4=class java.lang.String
+Call [7]:
+[Ljava.lang.String;
+0=jcpp.rmi.server.connection.IServer
+0=class java.lang.String
+1=jcpp.rmi.server.IRemoteSample
+1=class java.lang.String
+2=jcpp.rmi.server.connection.IGCClient
+2=class java.lang.String
+3=jcpp.rmi.server.connection.IGC
+3=class java.lang.String
+4=jcpp.rmi.server.connection.IRegistry
+4=class java.lang.String
+Call [8]:
+[Ljava.lang.String;
+0=jcpp.rmi.server.connection.IServer
+0=class java.lang.String
+1=jcpp.rmi.server.IRemoteSample
+1=class java.lang.String
+2=jcpp.rmi.server.connection.IGCClient
+2=class java.lang.String
+3=jcpp.rmi.server.connection.IGC
+3=class java.lang.String
+4=jcpp.rmi.server.connection.IRegistry
+4=class java.lang.String
+Call [9]:
+[Ljava.lang.String;
+0=jcpp.rmi.server.connection.IServer
+0=class java.lang.String
+1=jcpp.rmi.server.IRemoteSample
+1=class java.lang.String
+2=jcpp.rmi.server.connection.IGCClient
+2=class java.lang.String
+3=jcpp.rmi.server.connection.IGC
+3=class java.lang.String
+4=jcpp.rmi.server.connection.IRegistry
+4=class java.lang.String
+Call [10]:
+[Ljava.lang.String;
+0=jcpp.rmi.server.connection.IServer
+0=class java.lang.String
+1=jcpp.rmi.server.IRemoteSample
+1=class java.lang.String
+2=jcpp.rmi.server.connection.IGCClient
+2=class java.lang.String
+3=jcpp.rmi.server.connection.IGC
+3=class java.lang.String
+4=jcpp.rmi.server.connection.IRegistry
+4=class java.lang.String
+Call [11]:
+[Ljava.lang.String;
+0=jcpp.rmi.server.connection.IServer
+0=class java.lang.String
+1=jcpp.rmi.server.IRemoteSample
+1=class java.lang.String
+2=jcpp.rmi.server.connection.IGCClient
+2=class java.lang.String
+3=jcpp.rmi.server.connection.IGC
+3=class java.lang.String
+4=jcpp.rmi.server.connection.IRegistry
+4=class java.lang.String
+Call [12]:
+[Ljava.lang.String;
+0=jcpp.rmi.server.connection.IServer
+0=class java.lang.String
+1=jcpp.rmi.server.IRemoteSample
+1=class java.lang.String
+2=jcpp.rmi.server.connection.IGCClient
+2=class java.lang.String
+3=jcpp.rmi.server.connection.IGC
+3=class java.lang.String
+4=jcpp.rmi.server.connection.IRegistry
+4=class java.lang.String
+Call [13]:
+[Ljava.lang.String;
+0=jcpp.rmi.server.connection.IServer
+0=class java.lang.String
+1=jcpp.rmi.server.IRemoteSample
+1=class java.lang.String
+2=jcpp.rmi.server.connection.IGCClient
+2=class java.lang.String
+3=jcpp.rmi.server.connection.IGC
+3=class java.lang.String
+4=jcpp.rmi.server.connection.IRegistry
+4=class java.lang.String
+Call [14]:
+[Ljava.lang.String;
+0=jcpp.rmi.server.connection.IServer
+0=class java.lang.String
+1=jcpp.rmi.server.IRemoteSample
+1=class java.lang.String
+2=jcpp.rmi.server.connection.IGCClient
+2=class java.lang.String
+3=jcpp.rmi.server.connection.IGC
+3=class java.lang.String
+4=jcpp.rmi.server.connection.IRegistry
+4=class java.lang.String
+Call [15]:
+[Ljava.lang.String;
+0=jcpp.rmi.server.connection.IServer
+0=class java.lang.String
+1=jcpp.rmi.server.IRemoteSample
+1=class java.lang.String
+2=jcpp.rmi.server.connection.IGCClient
+2=class java.lang.String
+3=jcpp.rmi.server.connection.IGC
+3=class java.lang.String
+4=jcpp.rmi.server.connection.IRegistry
+4=class java.lang.String
+Call [16]:
+[Ljava.lang.String;
+0=jcpp.rmi.server.connection.IServer
+0=class java.lang.String
+1=jcpp.rmi.server.IRemoteSample
+1=class java.lang.String
+2=jcpp.rmi.server.connection.IGCClient
+2=class java.lang.String
+3=jcpp.rmi.server.connection.IGC
+3=class java.lang.String
+4=jcpp.rmi.server.connection.IRegistry
+4=class java.lang.String
+Call [17]:
+[Ljava.lang.String;
+0=jcpp.rmi.server.connection.IServer
+0=class java.lang.String
+1=jcpp.rmi.server.IRemoteSample
+1=class java.lang.String
+2=jcpp.rmi.server.connection.IGCClient
+2=class java.lang.String
+3=jcpp.rmi.server.connection.IGC
+3=class java.lang.String
+4=jcpp.rmi.server.connection.IRegistry
+4=class java.lang.String
+Call [18]:
+[Ljava.lang.String;
+0=jcpp.rmi.server.connection.IServer
+0=class java.lang.String
+1=jcpp.rmi.server.IRemoteSample
+1=class java.lang.String
+2=jcpp.rmi.server.connection.IGCClient
+2=class java.lang.String
+3=jcpp.rmi.server.connection.IGC
+3=class java.lang.String
+4=jcpp.rmi.server.connection.IRegistry
+4=class java.lang.String
+Call [19]:
+[Ljava.lang.String;
+0=jcpp.rmi.server.connection.IServer
+0=class java.lang.String
+1=jcpp.rmi.server.IRemoteSample
+1=class java.lang.String
+2=jcpp.rmi.server.connection.IGCClient
+2=class java.lang.String
+3=jcpp.rmi.server.connection.IGC
+3=class java.lang.String
+4=jcpp.rmi.server.connection.IRegistry
+4=class java.lang.String
+Call [20]:
+[Ljava.lang.String;
+0=jcpp.rmi.server.connection.IServer
+0=class java.lang.String
+1=jcpp.rmi.server.IRemoteSample
+1=class java.lang.String
+2=jcpp.rmi.server.connection.IGCClient
+2=class java.lang.String
+3=jcpp.rmi.server.connection.IGC
+3=class java.lang.String
+4=jcpp.rmi.server.connection.IRegistry
+4=class java.lang.String
+Call [21]:
+[Ljava.lang.String;
+0=jcpp.rmi.server.connection.IServer
+0=class java.lang.String
+1=jcpp.rmi.server.IRemoteSample
+1=class java.lang.String
+2=jcpp.rmi.server.connection.IGCClient
+2=class java.lang.String
+3=jcpp.rmi.server.connection.IGC
+3=class java.lang.String
+4=jcpp.rmi.server.connection.IRegistry
+4=class java.lang.String
+Call [22]:
+[Ljava.lang.String;
+0=jcpp.rmi.server.connection.IServer
+0=class java.lang.String
+1=jcpp.rmi.server.IRemoteSample
+1=class java.lang.String
+2=jcpp.rmi.server.connection.IGCClient
+2=class java.lang.String
+3=jcpp.rmi.server.connection.IGC
+3=class java.lang.String
+4=jcpp.rmi.server.connection.IRegistry
+4=class java.lang.String
+Call [23]:
+[Ljava.lang.String;
+0=jcpp.rmi.server.connection.IServer
+0=class java.lang.String
+1=jcpp.rmi.server.IRemoteSample
+1=class java.lang.String
+2=jcpp.rmi.server.connection.IGCClient
+2=class java.lang.String
+3=jcpp.rmi.server.connection.IGC
+3=class java.lang.String
+4=jcpp.rmi.server.connection.IRegistry
+4=class java.lang.String
+Call [24]:
+[Ljava.lang.String;
+0=jcpp.rmi.server.connection.IServer
+0=class java.lang.String
+1=jcpp.rmi.server.IRemoteSample
+1=class java.lang.String
+2=jcpp.rmi.server.connection.IGCClient
+2=class java.lang.String
+3=jcpp.rmi.server.connection.IGC
+3=class java.lang.String
+4=jcpp.rmi.server.connection.IRegistry
+4=class java.lang.String
+Call [25]:
+[Ljava.lang.String;
+0=jcpp.rmi.server.connection.IServer
+0=class java.lang.String
+1=jcpp.rmi.server.IRemoteSample
+1=class java.lang.String
+2=jcpp.rmi.server.connection.IGCClient
+2=class java.lang.String
+3=jcpp.rmi.server.connection.IGC
+3=class java.lang.String
+4=jcpp.rmi.server.connection.IRegistry
+4=class java.lang.String
+Call [26]:
+```
+
