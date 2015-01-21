@@ -1,5 +1,6 @@
-JCPP version of [JUNIT](http://junit.org/). It is used by all the test project, except the native test project. For the moment, defining tests using annotation is not implemented as it is not completely implemented in JCPP.
-The only way to define test is by extends TestCase or TestSuite and by overriding some methods.
+JCPP version of [JUNIT](http://junit.org/). It is used by all the test projects, except the native test project. 
+
+For the moment, defining tests using annotations is not implemented as annotations are not completely implemented in JCPP. The only way to define test is by extending JTestCase or JTestSuite and by overriding some methods.
 
 Here are some example:
 
