@@ -31,6 +31,3 @@ Before compiling JCPP, follow the below steps to install the necessary Eclipse a
 
 You should now be ready to build JCPP normally by invoking Maven: `mvn clean install`
 
-TODO:
-- Show command line and run sample
-- Show how to run the existing tests
