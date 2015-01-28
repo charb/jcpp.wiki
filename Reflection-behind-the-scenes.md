@@ -90,7 +90,7 @@ JPackage is described here because of its importance. In Java there is a way to 
 
 That's why JPackage is introduced. It will allow us to traverse all the virtual folders of the libraries and list all defined classes.
 
-#### **Automatic generation **
+#### **Automatic generation**
 
 Before the compilation, a Maven plugin will parse the code source using CDT and generate the described JClass, JField, JConstructor, ...
 
