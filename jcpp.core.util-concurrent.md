@@ -2,7 +2,9 @@ This project is the implementation of the JDK package java.util.concurrent.
 
 ### **jcpp::util::concurrent**
 
-An important part of the classes of java.util.concurrent are implemented concerning Executor and the ExecutorService. Here is a sample code using it:
+An important part of the classes of java.util.concurrent are implemented (Executor, ExecutorService, ...)
+
+ Here is a sample code using it:
 
 ```
     JExecutorService* executor=JExecutors::newCachedThreadPool();
