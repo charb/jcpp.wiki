@@ -58,3 +58,46 @@ Configuration class of the layer.
 
 The class that will start the Gateway server.
 
+## **Connection layer**
+
+This layer is the highest layer in JCPP RMI. It deals with objects, export them, listen to the transport layer calls, transform the coming data into method invocations, fetch the results, marshal them back, ...
+
+
+#### **ConnectionConfiguration class**
+
+The configuration class of the layer.
+
+#### **ObjectPointer class**
+
+Unique id of a remote object. It is the address of a remote object and contains all the necessary informations to call it.
+
+#### **ConnectionInputStream/ConnectionOutputStream class**
+
+These classes are used during the un/marshaling in order to:
+   
+   * replace all exported objects by pointers
+ 
+   * replace remote pointers by proxies
+
+   * replace local pointers by the real objects
+
+#### **GC/GCClient class**
+
+These classes are used to implement a pinging mechanism between the clients and the servers.
+
+Through GCClient class, the clients of remote objects ping its servers telling them that they are interested in the set of object ids.
+
+Through GC class, the servers check that the interested clients have pinged and are still in the exported objects. If they don't ping anymore, listeners are called in order to unexport and free the exported objects.
+
+#### **Invoker/ObjectHandler class**
+
+Remote objects are implemented using proxies, and the implementation of the proxies use the Invoker and the ObjectHandler class.
+
+#### **ObjectInformation(s) class**
+
+Used to wrap the exported object.
+
+#### **Server class**
+
+The entry point of the connection layer and the JCPP RMI.
+
