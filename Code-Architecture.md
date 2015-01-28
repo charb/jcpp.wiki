@@ -10,7 +10,7 @@ All API provided by this layer starts to look like Java API.
 
 ##### a. _jcpp.native.include_
 
-The API provided by the native layer. The API provide a homogenous way to access OS functionnalities like File manipulation, Socket read/accept, Threading, Process forking, Library loading, ...
+The API provided by the native layer. The API provides a homogenous way to access OS functionnalities like File manipulation, Socket read/accept, Threading, Process forking, Library loading, ...
 
 
 ##### b. _jcpp.native.windows_
@@ -75,7 +75,7 @@ This project contains the C++ version java.util.concurrent
 
 ##### j. _jcpp.core.java-util-concurrent-tests_
 
-Like previously this project aims is to marshal Java objects that will be unmarshalled by C++ test project.
+Like previous test projects, this project's aims is to marshal Java objects that will be unmarshalled by C++ test project.
 
 ##### k. _jcpp.core.util-concurrent-tests_
 
