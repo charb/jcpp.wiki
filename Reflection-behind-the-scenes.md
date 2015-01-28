@@ -131,7 +131,7 @@ class JCPP_EXPORT JStackOverflowError : public JVirtualMachineError {
 }
 ``` 
 
-   * *@IgnoreReflection* allows to skip the reflection generation for the following class
+   * **@IgnoreReflection** allows to skip the reflection generation for the following class
 
 ```
 // @IgnoreReflection()
