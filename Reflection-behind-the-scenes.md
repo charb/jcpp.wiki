@@ -142,7 +142,3 @@ class JCPP_EXPORT JProxy : public JObject{
 
 If you deactivate the generation, then you have to manually write all the needed classes JClass, JField, ... which we do in some objects of jcpp::lang package.
 
-
-
-
-* We can either implement all that manually or generate it using Maven plugin/CDT
