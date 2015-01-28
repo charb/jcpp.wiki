@@ -1,6 +1,6 @@
 C++ is not an interpreted language. That means that once it is compiled, if there is nothing in the code that we explicitly added in order to allow us on runtime to introspect the classes then it is almost impossible to do it afterward.
 
-That being said, the only way to do introspection is to explicitly add some code before compile time that will allow to do so, and this page will explain how JCPP does it.
+That being said, the only way to do introspection is to explicitly add some code before compile time that will allow us to do so, and this page will explain how JCPP does it.
 
 #### **jcpp::lang::reflect::JClass**
 
@@ -35,7 +35,7 @@ Like in Java, JField represents a field of a class. For every field in a class, 
 
    * the name of the field
    * the type of the field
-   * static methods that will to access the field on runtime
+   * static methods that will allow to access the field on runtime
    * the visibility of the field
 
 Here is an example of code adding a field in the initialize method of JClass:
@@ -86,9 +86,63 @@ m0->setProtected();
 
 #### **jcpp::lang::reflect::JPackage**
 
-JPackage is a described here because of its importance. In Java there is a way to list all classes contained in a Jar by opening the Jar and traversing the folders. In C++ there is no such way for libraries.
+JPackage is described here because of its importance. In Java there is a way to list all classes contained in a Jar by opening the Jar and traversing the folders. In C++ there is no such way for libraries.
 
 That's why JPackage is introduced. It will allow us to traverse all the virtual folders of the libraries and list all defined classes.
+
+#### **Automatic generation **
+
+Before the compilation, a Maven plugin will parse the code source using CDT and generate the described JClass, JField, JConstructor, ...
+
+Here is the plugin usage:
+
+```
+<build>
+	<plugins>
+		<plugin>
+			<groupId>charb.jcpp.build.pre.mavenplugin</groupId>
+			<artifactId>pre-mavenplugin</artifactId>
+			<executions>
+				<execution>
+					<id>process-sources</id>
+					<goals>
+						<goal>pre-compilation</goal>
+						<goal>post-compilation</goal>
+					</goals>
+					<configuration>
+						<addGcCode>false</addGcCode>
+						<addReflectionCode>true</addReflectionCode>
+					</configuration>
+				</execution>
+			</executions>
+		</plugin>
+	</plugins>
+</build>
+```
+
+You can use some Java annotations like that will be used by the CDT parser in order to configure the generated introspections classes. Here are the possible annotations:
+
+   * **@Class** allows to configure the canonical name, simple name
+
+```
+// @Class(canonicalName="java.lang.StackOverflowError", simpleName="StackOverflowError");
+class JCPP_EXPORT JStackOverflowError : public JVirtualMachineError {
+...
+}
+``` 
+
+   * *@IgnoreReflection* allows to skip the reflection generation for the following class
+
+```
+// @IgnoreReflection()
+class JCPP_EXPORT JProxy : public JObject{
+...
+}
+```
+
+If you deactivate the generation, then you have to manually write all the needed classes JClass, JField, ... which we do in some objects of jcpp::lang package.
+
+
 
 
 * We can either implement all that manually or generate it using Maven plugin/CDT
