@@ -51,10 +51,17 @@ On runtime, all the intercepted calls and fields will fill a structure that will
 
    * How to list the reachable objects from the root ones ?
 
+As you already noticed while explaining how reflection works, this part is very easy. CDT and Maven are used, and code is added in order to have reflection at runtime. And once we have reflection at runtime, it is very easy to traverse the graph of objects starting from the root objects.
 
 
+   * How does everything works together ?
 
-* Explain global algorithm
+The jcpp.core.gc is the module implementing the Garbage Collector. It doesn't depend on any JCPP project and uses native C++ structure, and some API from the native layer.
+
+Currently, collecting the unused objects is done in a simple way that should be enhanced after. A daemon thread wakes up, pauses all other threads, get all objects, and remove from the previous set all root objects and the reachable ones. Remains the unused ones that are killed using another asynchronous thread.
+
+Obviously, it is far from having the same results than current Java GC. The excellent news is that we opened the door to have the same performance than in Java, and all lessons learned from Java GC can be used to enhance JCPP GC.
+
 
 * Explain how CDT/Maven plugin helps
 
