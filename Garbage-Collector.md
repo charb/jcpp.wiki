@@ -7,7 +7,7 @@ Memory management is one of the hardest things to solve in order to have a worki
 
 This solution uses a C++ feature that all C++ compilers provide. Because we wanted to keep a very nice and easy API for JCPP, such solution couldn't be chosen.
 
-   * **Using [Boehm Garbage Collector](http://en.wikipedia.org/wiki/Boehm_garbage_collector) **
+   * **Using [Boehm Garbage Collector](http://en.wikipedia.org/wiki/Boehm_garbage_collector)**
 
 This solution intervene at the level of the compilers and add a layer at the memory creation. Solution was not chosen because of its deep integration with compilers.
 
