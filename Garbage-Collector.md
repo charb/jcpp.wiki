@@ -1,4 +1,4 @@
-Memory management is one of the hardest things to solve in order to have a working JCPP with its powerful features.
+Memory management is one of the hardest thing to solve in order to have a working JCPP with its powerful features.
 
 
 #### **How is it possible to solve it?**
@@ -17,7 +17,7 @@ JCPP uses a [Mark and sweep](http://www.brpreiss.com/books/opus5/html/page424.ht
 
 In order to do so, here are the elements needed for the algorithm.
 
-   * First, we need to be able to reach all the created JObject. 
+   * First, we need to be able to reach all the created JObject
 
 Obviously, JCPP manages the memory of its created objects, the ones that extend jcpp::lang::JObject, and not any C++ objects. So each time a JCPP object is created, a JObject constructor is called which allows us to list all the JCPP objects that should be managed.
 
@@ -25,11 +25,37 @@ Obviously, JCPP manages the memory of its created objects, the ones that extend 
 
 The root objects are the following ones:
 
-      * the static objects
+      1. all objects of static fields
 
-      * 
+      2. all variables and parameters declared in the current running methods
+
+      3. all fields of objects which have at least one running method
+
+
+JCPP uses CDT and Maven in order to have an updated list of the previously described roots. Before compiling, JCPP parses the C++ source code and generates new source code containing the original code with extra code that intercept needed method calls, field declarations, ...
+
+You can see it like a kind of [Aspect Oriented Programming](http://en.wikipedia.org/wiki/Aspect-oriented_programming) 
+
+JCPP is adding needed code in order to intercept the following:
+
+      1. all JCPP constructors call
+
+      2. all JCPP static fields
+
+      3. all parameters and variables declared in methods
+
+      4. all JCPP method calls 
+
+On runtime, all the intercepted calls and fields will fill a structure that will represent the created objects, the current invoked methods, their parameters, the used variables, ...
+
+
+   * How to list the reachable objects from the root ones ?
+
+
 
 
 * Explain global algorithm
+
 * Explain how CDT/Maven plugin helps
+
 * Explain more advanced things like: what is the generated code, ...
